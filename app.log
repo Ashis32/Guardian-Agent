@@ -1,0 +1,451 @@
+{"timestamp": "2025-11-01T09:35:25.825320Z", "level": "INFO", "message": "demo_app started", "module": "app", "funcName": "run_loop", "line": 61}
+{"timestamp": "2025-11-01T09:35:25.826094Z", "level": "INFO", "message": "request_id=r-1 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:26.061520Z", "level": "INFO", "message": "request_id=r-1 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:26.867125Z", "level": "INFO", "message": "request_id=r-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:27.095320Z", "level": "INFO", "message": "request_id=r-2 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:27.898024Z", "level": "INFO", "message": "request_id=r-3 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:28.043564Z", "level": "INFO", "message": "request_id=r-3 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:28.847624Z", "level": "INFO", "message": "request_id=r-4 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:29.019460Z", "level": "WARNING", "message": "request_id=r-4 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:29.825109Z", "level": "INFO", "message": "request_id=r-5 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:29.984067Z", "level": "INFO", "message": "request_id=r-5 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:30.789759Z", "level": "INFO", "message": "request_id=r-6 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:30.904753Z", "level": "WARNING", "message": "request_id=r-6 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:31.710476Z", "level": "INFO", "message": "request_id=r-7 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:31.911575Z", "level": "ERROR", "message": "request_id=r-7 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:35:32.718988Z", "level": "INFO", "message": "request_id=r-8 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:32.856590Z", "level": "INFO", "message": "request_id=r-8 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:33.662039Z", "level": "INFO", "message": "request_id=r-9 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:33.778243Z", "level": "WARNING", "message": "request_id=r-9 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:34.584114Z", "level": "INFO", "message": "request_id=r-10 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:34.761172Z", "level": "INFO", "message": "request_id=r-10 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:35.564509Z", "level": "INFO", "message": "request_id=r-11 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:35.781632Z", "level": "INFO", "message": "request_id=r-11 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:36.586116Z", "level": "INFO", "message": "request_id=r-12 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:36.820484Z", "level": "ERROR", "message": "request_id=r-12 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:35:37.626901Z", "level": "INFO", "message": "request_id=r-13 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:37.721053Z", "level": "WARNING", "message": "request_id=r-13 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:38.527210Z", "level": "INFO", "message": "request_id=r-14 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:38.586674Z", "level": "INFO", "message": "request_id=r-14 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:39.391341Z", "level": "INFO", "message": "request_id=r-15 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:39.548369Z", "level": "WARNING", "message": "request_id=r-15 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:40.352789Z", "level": "INFO", "message": "request_id=r-16 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:40.438348Z", "level": "WARNING", "message": "request_id=r-16 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:41.243644Z", "level": "INFO", "message": "request_id=r-17 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:41.483133Z", "level": "INFO", "message": "request_id=r-17 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:42.287225Z", "level": "INFO", "message": "request_id=r-18 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:42.506237Z", "level": "INFO", "message": "request_id=r-18 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:43.311867Z", "level": "INFO", "message": "request_id=r-19 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:43.420531Z", "level": "INFO", "message": "request_id=r-19 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:44.226711Z", "level": "INFO", "message": "request_id=r-20 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:44.343660Z", "level": "INFO", "message": "request_id=r-20 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:45.149339Z", "level": "INFO", "message": "request_id=r-21 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:45.262248Z", "level": "INFO", "message": "request_id=r-21 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:46.068556Z", "level": "INFO", "message": "request_id=r-22 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:46.266565Z", "level": "INFO", "message": "request_id=r-22 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:47.070460Z", "level": "INFO", "message": "request_id=r-23 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:47.281903Z", "level": "WARNING", "message": "request_id=r-23 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:48.087374Z", "level": "INFO", "message": "request_id=r-24 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:48.214468Z", "level": "INFO", "message": "request_id=r-24 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:49.017301Z", "level": "INFO", "message": "request_id=r-25 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:49.270031Z", "level": "WARNING", "message": "request_id=r-25 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:50.075739Z", "level": "INFO", "message": "request_id=r-26 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:50.304077Z", "level": "INFO", "message": "request_id=r-26 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:51.109774Z", "level": "INFO", "message": "request_id=r-27 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:51.298571Z", "level": "INFO", "message": "request_id=r-27 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.104306Z", "level": "INFO", "message": "request_id=burst-28-0 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:52.171530Z", "level": "INFO", "message": "request_id=burst-28-0 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.172100Z", "level": "INFO", "message": "request_id=burst-28-1 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:52.300080Z", "level": "INFO", "message": "request_id=burst-28-1 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.300651Z", "level": "INFO", "message": "request_id=burst-28-2 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:52.478756Z", "level": "INFO", "message": "request_id=burst-28-2 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.479353Z", "level": "INFO", "message": "request_id=burst-28-3 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:52.711334Z", "level": "INFO", "message": "request_id=burst-28-3 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.711905Z", "level": "INFO", "message": "request_id=burst-28-4 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:52.896816Z", "level": "INFO", "message": "request_id=burst-28-4 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:52.897461Z", "level": "INFO", "message": "request_id=burst-28-5 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:53.074357Z", "level": "INFO", "message": "request_id=burst-28-5 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:53.074853Z", "level": "INFO", "message": "request_id=burst-28-6 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:53.311945Z", "level": "WARNING", "message": "request_id=burst-28-6 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:35:54.117662Z", "level": "INFO", "message": "request_id=r-29 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:54.263654Z", "level": "INFO", "message": "request_id=r-29 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:55.068477Z", "level": "INFO", "message": "request_id=r-30 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:55.291813Z", "level": "INFO", "message": "request_id=r-30 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:56.095231Z", "level": "INFO", "message": "request_id=r-31 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:56.346735Z", "level": "INFO", "message": "request_id=r-31 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:57.152439Z", "level": "INFO", "message": "request_id=r-32 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:57.329791Z", "level": "ERROR", "message": "request_id=r-32 action=api status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: api catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:35:58.136114Z", "level": "INFO", "message": "request_id=r-33 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:58.273573Z", "level": "INFO", "message": "request_id=r-33 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:35:59.079288Z", "level": "INFO", "message": "request_id=r-34 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:35:59.220311Z", "level": "ERROR", "message": "request_id=r-34 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:00.022644Z", "level": "INFO", "message": "request_id=r-35 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:00.095113Z", "level": "INFO", "message": "request_id=r-35 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:00.901040Z", "level": "INFO", "message": "request_id=r-36 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:01.025726Z", "level": "INFO", "message": "request_id=r-36 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:01.827176Z", "level": "INFO", "message": "request_id=r-37 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:01.915269Z", "level": "INFO", "message": "request_id=r-37 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:02.720650Z", "level": "INFO", "message": "request_id=r-38 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:02.904593Z", "level": "INFO", "message": "request_id=r-38 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:03.706253Z", "level": "INFO", "message": "request_id=r-39 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:03.779165Z", "level": "ERROR", "message": "request_id=r-39 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:04.585266Z", "level": "INFO", "message": "request_id=r-40 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:04.792026Z", "level": "INFO", "message": "request_id=r-40 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:05.594568Z", "level": "INFO", "message": "request_id=r-41 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:05.758284Z", "level": "INFO", "message": "request_id=r-41 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:06.563916Z", "level": "INFO", "message": "request_id=r-42 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:06.792901Z", "level": "INFO", "message": "request_id=r-42 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:07.598272Z", "level": "INFO", "message": "request_id=r-43 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:07.747354Z", "level": "INFO", "message": "request_id=r-43 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:08.550651Z", "level": "INFO", "message": "request_id=r-44 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:08.781517Z", "level": "INFO", "message": "request_id=r-44 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:09.587139Z", "level": "INFO", "message": "request_id=r-45 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:09.720135Z", "level": "ERROR", "message": "request_id=r-45 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:10.526370Z", "level": "INFO", "message": "request_id=r-46 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:10.758925Z", "level": "ERROR", "message": "request_id=r-46 action=api status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: api catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:11.564488Z", "level": "INFO", "message": "request_id=r-47 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:11.632680Z", "level": "ERROR", "message": "request_id=r-47 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:12.438587Z", "level": "INFO", "message": "request_id=r-48 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:12.508162Z", "level": "INFO", "message": "request_id=r-48 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:13.313737Z", "level": "INFO", "message": "request_id=r-49 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:13.390240Z", "level": "INFO", "message": "request_id=r-49 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:14.195817Z", "level": "INFO", "message": "request_id=r-50 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:14.354433Z", "level": "INFO", "message": "request_id=r-50 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:15.157704Z", "level": "INFO", "message": "request_id=r-51 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:15.263676Z", "level": "INFO", "message": "request_id=r-51 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:16.068957Z", "level": "INFO", "message": "request_id=r-52 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:16.277186Z", "level": "INFO", "message": "request_id=r-52 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:17.083311Z", "level": "INFO", "message": "request_id=r-53 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:17.200798Z", "level": "INFO", "message": "request_id=r-53 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:18.006479Z", "level": "INFO", "message": "request_id=r-54 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:18.244818Z", "level": "INFO", "message": "request_id=r-54 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.050441Z", "level": "INFO", "message": "request_id=burst-55-0 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.106646Z", "level": "INFO", "message": "request_id=burst-55-0 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.107034Z", "level": "INFO", "message": "request_id=burst-55-1 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.331785Z", "level": "INFO", "message": "request_id=burst-55-1 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.332295Z", "level": "INFO", "message": "request_id=burst-55-2 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.528673Z", "level": "INFO", "message": "request_id=burst-55-2 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.529123Z", "level": "INFO", "message": "request_id=burst-55-3 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.775813Z", "level": "INFO", "message": "request_id=burst-55-3 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.776380Z", "level": "INFO", "message": "request_id=burst-55-4 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.870917Z", "level": "INFO", "message": "request_id=burst-55-4 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.871425Z", "level": "INFO", "message": "request_id=burst-55-5 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:19.980532Z", "level": "INFO", "message": "request_id=burst-55-5 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:19.980918Z", "level": "INFO", "message": "request_id=burst-55-6 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:20.081906Z", "level": "WARNING", "message": "request_id=burst-55-6 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:20.888266Z", "level": "INFO", "message": "request_id=r-56 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:20.946865Z", "level": "INFO", "message": "request_id=r-56 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:21.750769Z", "level": "INFO", "message": "request_id=r-57 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:21.960701Z", "level": "WARNING", "message": "request_id=r-57 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:22.765660Z", "level": "INFO", "message": "request_id=r-58 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:23.001852Z", "level": "INFO", "message": "request_id=r-58 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:23.807534Z", "level": "INFO", "message": "request_id=r-59 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:24.030797Z", "level": "INFO", "message": "request_id=r-59 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:24.836463Z", "level": "INFO", "message": "request_id=r-60 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:25.083724Z", "level": "WARNING", "message": "request_id=r-60 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:25.887480Z", "level": "INFO", "message": "request_id=r-61 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:26.028753Z", "level": "INFO", "message": "request_id=r-61 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:26.834279Z", "level": "INFO", "message": "request_id=r-62 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:27.043702Z", "level": "INFO", "message": "request_id=r-62 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:27.849361Z", "level": "INFO", "message": "request_id=r-63 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:27.986418Z", "level": "INFO", "message": "request_id=r-63 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:28.789632Z", "level": "INFO", "message": "request_id=r-64 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:28.936193Z", "level": "INFO", "message": "request_id=r-64 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:29.737508Z", "level": "INFO", "message": "request_id=r-65 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:29.798038Z", "level": "INFO", "message": "request_id=r-65 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:30.603214Z", "level": "INFO", "message": "request_id=r-66 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:30.744355Z", "level": "ERROR", "message": "request_id=r-66 action=api status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: api catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:31.551152Z", "level": "INFO", "message": "request_id=r-67 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:31.617001Z", "level": "INFO", "message": "request_id=r-67 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:32.418712Z", "level": "INFO", "message": "request_id=r-68 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:32.513811Z", "level": "INFO", "message": "request_id=r-68 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:33.318834Z", "level": "INFO", "message": "request_id=burst-69-0 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.374090Z", "level": "INFO", "message": "request_id=burst-69-0 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:33.374651Z", "level": "INFO", "message": "request_id=burst-69-1 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.469827Z", "level": "INFO", "message": "request_id=burst-69-1 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:33.470393Z", "level": "INFO", "message": "request_id=burst-69-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.551269Z", "level": "INFO", "message": "request_id=burst-69-2 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:33.551708Z", "level": "INFO", "message": "request_id=burst-69-3 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.713993Z", "level": "ERROR", "message": "request_id=burst-69-3 action=cache status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: cache catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:33.715131Z", "level": "INFO", "message": "request_id=burst-69-4 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.790139Z", "level": "INFO", "message": "request_id=burst-69-4 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:33.790715Z", "level": "INFO", "message": "request_id=burst-69-5 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:33.887209Z", "level": "ERROR", "message": "request_id=burst-69-5 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:34.693419Z", "level": "INFO", "message": "request_id=burst-70-0 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:34.908877Z", "level": "WARNING", "message": "request_id=burst-70-0 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:34.909454Z", "level": "INFO", "message": "request_id=burst-70-1 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:35.078777Z", "level": "WARNING", "message": "request_id=burst-70-1 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:35.079339Z", "level": "INFO", "message": "request_id=burst-70-2 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:35.277456Z", "level": "ERROR", "message": "request_id=burst-70-2 action=cache status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: cache catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:35.278539Z", "level": "INFO", "message": "request_id=burst-70-3 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:35.383751Z", "level": "INFO", "message": "request_id=burst-70-3 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:35.383990Z", "level": "INFO", "message": "request_id=burst-70-4 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:35.541205Z", "level": "INFO", "message": "request_id=burst-70-4 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:35.541767Z", "level": "INFO", "message": "request_id=burst-70-5 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:35.628160Z", "level": "INFO", "message": "request_id=burst-70-5 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:36.433422Z", "level": "INFO", "message": "request_id=r-71 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:36.668020Z", "level": "WARNING", "message": "request_id=r-71 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:37.472266Z", "level": "INFO", "message": "request_id=r-72 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:37.663837Z", "level": "INFO", "message": "request_id=r-72 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:38.465791Z", "level": "INFO", "message": "request_id=r-73 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:38.528817Z", "level": "INFO", "message": "request_id=r-73 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:39.334980Z", "level": "INFO", "message": "request_id=r-74 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:39.469443Z", "level": "INFO", "message": "request_id=r-74 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:40.275186Z", "level": "INFO", "message": "request_id=r-75 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:40.414745Z", "level": "INFO", "message": "request_id=r-75 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:41.220050Z", "level": "INFO", "message": "request_id=burst-76-0 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:41.317041Z", "level": "INFO", "message": "request_id=burst-76-0 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:41.317342Z", "level": "INFO", "message": "request_id=burst-76-1 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:41.488087Z", "level": "INFO", "message": "request_id=burst-76-1 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:41.488799Z", "level": "INFO", "message": "request_id=burst-76-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:41.719862Z", "level": "WARNING", "message": "request_id=burst-76-2 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:41.720515Z", "level": "INFO", "message": "request_id=burst-76-3 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:41.848404Z", "level": "INFO", "message": "request_id=burst-76-3 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:41.848909Z", "level": "INFO", "message": "request_id=burst-76-4 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:41.965704Z", "level": "INFO", "message": "request_id=burst-76-4 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:41.966361Z", "level": "INFO", "message": "request_id=burst-76-5 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:42.141038Z", "level": "INFO", "message": "request_id=burst-76-5 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:42.141566Z", "level": "INFO", "message": "request_id=burst-76-6 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:42.369819Z", "level": "INFO", "message": "request_id=burst-76-6 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:43.176574Z", "level": "INFO", "message": "request_id=r-77 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:43.291657Z", "level": "INFO", "message": "request_id=r-77 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:44.096824Z", "level": "INFO", "message": "request_id=r-78 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:44.270628Z", "level": "INFO", "message": "request_id=r-78 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:45.075910Z", "level": "INFO", "message": "request_id=r-79 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:45.243265Z", "level": "INFO", "message": "request_id=r-79 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:46.045471Z", "level": "INFO", "message": "request_id=r-80 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:46.203139Z", "level": "INFO", "message": "request_id=r-80 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:47.005505Z", "level": "INFO", "message": "request_id=burst-81-0 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:47.152479Z", "level": "INFO", "message": "request_id=burst-81-0 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:47.153049Z", "level": "INFO", "message": "request_id=burst-81-1 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:47.387788Z", "level": "INFO", "message": "request_id=burst-81-1 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:47.388359Z", "level": "INFO", "message": "request_id=burst-81-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:47.520932Z", "level": "WARNING", "message": "request_id=burst-81-2 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:47.521790Z", "level": "INFO", "message": "request_id=burst-81-3 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:47.695926Z", "level": "INFO", "message": "request_id=burst-81-3 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:48.496923Z", "level": "INFO", "message": "request_id=r-82 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:48.644232Z", "level": "INFO", "message": "request_id=r-82 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:49.449803Z", "level": "INFO", "message": "request_id=r-83 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:49.644906Z", "level": "INFO", "message": "request_id=r-83 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:50.450525Z", "level": "INFO", "message": "request_id=r-84 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:50.586332Z", "level": "INFO", "message": "request_id=r-84 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:51.388713Z", "level": "INFO", "message": "request_id=r-85 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:51.495193Z", "level": "INFO", "message": "request_id=r-85 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:52.297438Z", "level": "INFO", "message": "request_id=r-86 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:52.465844Z", "level": "INFO", "message": "request_id=r-86 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:53.271122Z", "level": "INFO", "message": "request_id=r-87 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:53.412921Z", "level": "INFO", "message": "request_id=r-87 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:54.215387Z", "level": "INFO", "message": "request_id=r-88 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:54.449301Z", "level": "INFO", "message": "request_id=r-88 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:55.254377Z", "level": "INFO", "message": "request_id=r-89 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:55.394955Z", "level": "INFO", "message": "request_id=r-89 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:36:56.200332Z", "level": "INFO", "message": "request_id=r-90 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:56.453732Z", "level": "WARNING", "message": "request_id=r-90 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:57.259502Z", "level": "INFO", "message": "request_id=r-91 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:57.406463Z", "level": "ERROR", "message": "request_id=r-91 action=api status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: api catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:36:58.209229Z", "level": "INFO", "message": "request_id=r-92 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:58.295480Z", "level": "WARNING", "message": "request_id=r-92 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:36:59.101999Z", "level": "INFO", "message": "request_id=r-93 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:36:59.236718Z", "level": "INFO", "message": "request_id=r-93 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:00.041967Z", "level": "INFO", "message": "request_id=r-94 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:00.248902Z", "level": "ERROR", "message": "request_id=r-94 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:37:01.054426Z", "level": "INFO", "message": "request_id=r-95 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:01.221545Z", "level": "INFO", "message": "request_id=r-95 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:02.023217Z", "level": "INFO", "message": "request_id=r-96 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:02.087717Z", "level": "WARNING", "message": "request_id=r-96 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:02.893354Z", "level": "INFO", "message": "request_id=r-97 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:03.132889Z", "level": "INFO", "message": "request_id=r-97 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:03.938930Z", "level": "INFO", "message": "request_id=r-98 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:04.121059Z", "level": "INFO", "message": "request_id=r-98 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:04.926178Z", "level": "INFO", "message": "request_id=r-99 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:05.175752Z", "level": "INFO", "message": "request_id=r-99 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:05.981289Z", "level": "INFO", "message": "request_id=r-100 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:06.162244Z", "level": "INFO", "message": "request_id=r-100 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:06.968095Z", "level": "INFO", "message": "request_id=burst-101-0 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.069260Z", "level": "INFO", "message": "request_id=burst-101-0 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:07.069703Z", "level": "INFO", "message": "request_id=burst-101-1 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.306974Z", "level": "INFO", "message": "request_id=burst-101-1 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:07.307579Z", "level": "INFO", "message": "request_id=burst-101-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.383751Z", "level": "INFO", "message": "request_id=burst-101-2 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:07.384177Z", "level": "INFO", "message": "request_id=burst-101-3 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.589578Z", "level": "ERROR", "message": "request_id=burst-101-3 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:37:07.590959Z", "level": "INFO", "message": "request_id=burst-101-4 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.774827Z", "level": "ERROR", "message": "request_id=burst-101-4 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:37:07.775872Z", "level": "INFO", "message": "request_id=burst-101-5 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:07.838733Z", "level": "WARNING", "message": "request_id=burst-101-5 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:07.839309Z", "level": "INFO", "message": "request_id=burst-101-6 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:08.003529Z", "level": "WARNING", "message": "request_id=burst-101-6 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:08.809120Z", "level": "INFO", "message": "request_id=r-102 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:08.948624Z", "level": "INFO", "message": "request_id=r-102 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:09.749603Z", "level": "INFO", "message": "request_id=r-103 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:09.945225Z", "level": "INFO", "message": "request_id=r-103 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:10.750971Z", "level": "INFO", "message": "request_id=r-104 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:10.921075Z", "level": "INFO", "message": "request_id=r-104 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:11.726719Z", "level": "INFO", "message": "request_id=r-105 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:11.832232Z", "level": "INFO", "message": "request_id=r-105 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:12.637846Z", "level": "INFO", "message": "request_id=r-106 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:12.853456Z", "level": "INFO", "message": "request_id=r-106 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:13.654504Z", "level": "INFO", "message": "request_id=r-107 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:13.835153Z", "level": "WARNING", "message": "request_id=r-107 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:14.637822Z", "level": "INFO", "message": "request_id=r-108 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:14.711325Z", "level": "ERROR", "message": "request_id=r-108 action=auth status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: auth catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:37:15.516990Z", "level": "INFO", "message": "request_id=r-109 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:15.608932Z", "level": "INFO", "message": "request_id=r-109 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:16.414629Z", "level": "INFO", "message": "request_id=r-110 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:16.503221Z", "level": "INFO", "message": "request_id=r-110 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:17.304549Z", "level": "INFO", "message": "request_id=r-111 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:17.403388Z", "level": "INFO", "message": "request_id=r-111 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:18.208997Z", "level": "INFO", "message": "request_id=r-112 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:18.432012Z", "level": "INFO", "message": "request_id=r-112 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:19.237648Z", "level": "INFO", "message": "request_id=r-113 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:19.431807Z", "level": "INFO", "message": "request_id=r-113 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:20.234480Z", "level": "INFO", "message": "request_id=r-114 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:20.481203Z", "level": "INFO", "message": "request_id=r-114 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:21.286535Z", "level": "INFO", "message": "request_id=r-115 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:21.356229Z", "level": "INFO", "message": "request_id=r-115 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:22.162103Z", "level": "INFO", "message": "request_id=r-116 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:22.395697Z", "level": "WARNING", "message": "request_id=r-116 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:23.197006Z", "level": "INFO", "message": "request_id=r-117 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:23.307025Z", "level": "WARNING", "message": "request_id=r-117 action=database status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:24.112691Z", "level": "INFO", "message": "request_id=r-118 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:24.188200Z", "level": "INFO", "message": "request_id=r-118 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:24.988978Z", "level": "INFO", "message": "request_id=burst-119-0 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.207114Z", "level": "INFO", "message": "request_id=burst-119-0 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:25.207697Z", "level": "INFO", "message": "request_id=burst-119-1 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.419809Z", "level": "WARNING", "message": "request_id=burst-119-1 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:25.420075Z", "level": "INFO", "message": "request_id=burst-119-2 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.512115Z", "level": "INFO", "message": "request_id=burst-119-2 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:25.512264Z", "level": "INFO", "message": "request_id=burst-119-3 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.590825Z", "level": "WARNING", "message": "request_id=burst-119-3 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:25.591421Z", "level": "INFO", "message": "request_id=burst-119-4 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.757486Z", "level": "WARNING", "message": "request_id=burst-119-4 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:25.758057Z", "level": "INFO", "message": "request_id=burst-119-5 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:25.897049Z", "level": "INFO", "message": "request_id=burst-119-5 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:25.897538Z", "level": "INFO", "message": "request_id=burst-119-6 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:26.054585Z", "level": "INFO", "message": "request_id=burst-119-6 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:26.858091Z", "level": "INFO", "message": "request_id=r-120 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:26.986713Z", "level": "INFO", "message": "request_id=r-120 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:27.792396Z", "level": "INFO", "message": "request_id=r-121 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:27.965385Z", "level": "INFO", "message": "request_id=r-121 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:28.771066Z", "level": "INFO", "message": "request_id=r-122 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:28.835595Z", "level": "INFO", "message": "request_id=r-122 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:29.636474Z", "level": "INFO", "message": "request_id=r-123 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:29.859230Z", "level": "INFO", "message": "request_id=r-123 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:30.664752Z", "level": "INFO", "message": "request_id=r-124 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:30.788313Z", "level": "WARNING", "message": "request_id=r-124 action=api status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:31.593891Z", "level": "INFO", "message": "request_id=r-125 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:31.814109Z", "level": "INFO", "message": "request_id=r-125 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:32.615651Z", "level": "INFO", "message": "request_id=r-126 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:32.813565Z", "level": "ERROR", "message": "request_id=r-126 action=compute status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: compute catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:37:33.615458Z", "level": "INFO", "message": "request_id=r-127 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:33.695040Z", "level": "INFO", "message": "request_id=r-127 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:34.500676Z", "level": "INFO", "message": "request_id=r-128 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:34.607251Z", "level": "INFO", "message": "request_id=r-128 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:35.412884Z", "level": "INFO", "message": "request_id=r-129 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:35.551303Z", "level": "INFO", "message": "request_id=r-129 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:36.356695Z", "level": "INFO", "message": "request_id=r-130 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:36.512285Z", "level": "INFO", "message": "request_id=r-130 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:37.314769Z", "level": "INFO", "message": "request_id=r-131 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:37.562519Z", "level": "WARNING", "message": "request_id=r-131 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:38.364184Z", "level": "INFO", "message": "request_id=r-132 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:38.520259Z", "level": "INFO", "message": "request_id=r-132 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:39.321038Z", "level": "INFO", "message": "request_id=r-133 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:39.405520Z", "level": "INFO", "message": "request_id=r-133 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:40.211004Z", "level": "INFO", "message": "request_id=r-134 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:40.362427Z", "level": "INFO", "message": "request_id=r-134 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:41.167838Z", "level": "INFO", "message": "request_id=r-135 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:41.276563Z", "level": "WARNING", "message": "request_id=r-135 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:42.079304Z", "level": "INFO", "message": "request_id=r-136 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:42.157977Z", "level": "INFO", "message": "request_id=r-136 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:42.963439Z", "level": "INFO", "message": "request_id=r-137 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:43.154657Z", "level": "INFO", "message": "request_id=r-137 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:43.958313Z", "level": "INFO", "message": "request_id=burst-138-0 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:44.148476Z", "level": "WARNING", "message": "request_id=burst-138-0 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:44.149202Z", "level": "INFO", "message": "request_id=burst-138-1 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:44.401450Z", "level": "INFO", "message": "request_id=burst-138-1 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:44.402039Z", "level": "INFO", "message": "request_id=burst-138-2 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:44.545769Z", "level": "WARNING", "message": "request_id=burst-138-2 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:44.546146Z", "level": "INFO", "message": "request_id=burst-138-3 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:44.657898Z", "level": "INFO", "message": "request_id=burst-138-3 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:45.461959Z", "level": "INFO", "message": "request_id=r-139 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:45.672598Z", "level": "INFO", "message": "request_id=r-139 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:46.478237Z", "level": "INFO", "message": "request_id=r-140 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:46.535518Z", "level": "INFO", "message": "request_id=r-140 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:47.341171Z", "level": "INFO", "message": "request_id=r-141 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:47.554742Z", "level": "INFO", "message": "request_id=r-141 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:48.360471Z", "level": "INFO", "message": "request_id=r-142 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:48.560131Z", "level": "INFO", "message": "request_id=r-142 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:49.365643Z", "level": "INFO", "message": "request_id=r-143 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:49.461875Z", "level": "INFO", "message": "request_id=r-143 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:50.267428Z", "level": "INFO", "message": "request_id=r-144 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:50.441320Z", "level": "INFO", "message": "request_id=r-144 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:51.246665Z", "level": "INFO", "message": "request_id=r-145 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:51.445795Z", "level": "INFO", "message": "request_id=r-145 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:52.249366Z", "level": "INFO", "message": "request_id=r-146 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:52.329327Z", "level": "INFO", "message": "request_id=r-146 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:53.135338Z", "level": "INFO", "message": "request_id=r-147 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:53.364883Z", "level": "INFO", "message": "request_id=r-147 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:54.170648Z", "level": "INFO", "message": "request_id=burst-148-0 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:54.415539Z", "level": "INFO", "message": "request_id=burst-148-0 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:54.415874Z", "level": "INFO", "message": "request_id=burst-148-1 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:54.622469Z", "level": "INFO", "message": "request_id=burst-148-1 action=cache status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:54.623234Z", "level": "INFO", "message": "request_id=burst-148-2 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:54.804846Z", "level": "INFO", "message": "request_id=burst-148-2 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:54.805437Z", "level": "INFO", "message": "request_id=burst-148-3 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:55.051795Z", "level": "INFO", "message": "request_id=burst-148-3 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:55.052466Z", "level": "INFO", "message": "request_id=burst-148-4 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:55.262765Z", "level": "WARNING", "message": "request_id=burst-148-4 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:55.264298Z", "level": "INFO", "message": "request_id=burst-148-5 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:55.470280Z", "level": "INFO", "message": "request_id=burst-148-5 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:56.275537Z", "level": "INFO", "message": "request_id=r-149 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:56.518249Z", "level": "INFO", "message": "request_id=r-149 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:57.321599Z", "level": "INFO", "message": "request_id=r-150 action=cache status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:57.472450Z", "level": "WARNING", "message": "request_id=r-150 action=cache status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:37:58.278157Z", "level": "INFO", "message": "request_id=r-151 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:58.421630Z", "level": "INFO", "message": "request_id=r-151 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:37:59.224589Z", "level": "INFO", "message": "request_id=r-152 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:37:59.336813Z", "level": "INFO", "message": "request_id=r-152 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:00.142128Z", "level": "INFO", "message": "request_id=r-153 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:00.362062Z", "level": "INFO", "message": "request_id=r-153 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:01.163893Z", "level": "INFO", "message": "request_id=r-154 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:01.355250Z", "level": "WARNING", "message": "request_id=r-154 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:38:02.158557Z", "level": "INFO", "message": "request_id=r-155 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:02.266152Z", "level": "INFO", "message": "request_id=r-155 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:03.068427Z", "level": "INFO", "message": "request_id=r-156 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:03.180852Z", "level": "ERROR", "message": "request_id=r-156 action=database status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: database catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:38:03.987239Z", "level": "INFO", "message": "request_id=r-157 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:04.204777Z", "level": "INFO", "message": "request_id=r-157 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:05.010501Z", "level": "INFO", "message": "request_id=r-158 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:05.195386Z", "level": "INFO", "message": "request_id=r-158 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:05.998237Z", "level": "INFO", "message": "request_id=r-159 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:06.227206Z", "level": "WARNING", "message": "request_id=r-159 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:38:07.029376Z", "level": "INFO", "message": "request_id=r-160 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:07.201308Z", "level": "INFO", "message": "request_id=r-160 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:08.007174Z", "level": "INFO", "message": "request_id=r-161 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:08.116928Z", "level": "INFO", "message": "request_id=r-161 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:08.922585Z", "level": "INFO", "message": "request_id=r-162 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:09.013099Z", "level": "INFO", "message": "request_id=r-162 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:09.818815Z", "level": "INFO", "message": "request_id=r-163 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:09.987312Z", "level": "INFO", "message": "request_id=r-163 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:10.788162Z", "level": "INFO", "message": "request_id=r-164 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:10.916427Z", "level": "INFO", "message": "request_id=r-164 action=compute status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:11.722244Z", "level": "INFO", "message": "request_id=r-165 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:11.787107Z", "level": "INFO", "message": "request_id=r-165 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:12.592818Z", "level": "INFO", "message": "request_id=r-166 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:12.799025Z", "level": "INFO", "message": "request_id=r-166 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:13.603645Z", "level": "INFO", "message": "request_id=r-167 action=compute status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:13.696444Z", "level": "WARNING", "message": "request_id=r-167 action=compute status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:38:14.502171Z", "level": "INFO", "message": "request_id=r-168 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:14.735620Z", "level": "INFO", "message": "request_id=r-168 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:15.541026Z", "level": "INFO", "message": "request_id=r-169 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:15.618674Z", "level": "ERROR", "message": "request_id=r-169 action=api status=error", "module": "app", "funcName": "process_request", "line": 54, "exc_info": "Traceback (most recent call last):\n  File \"/Users/ashiskumarbeghura/Downloads/Super hack project/demo_error_application/app.py\", line 52, in process_request\n    raise RuntimeError(f\"{action} catastrophic failure (simulated)\")\nRuntimeError: api catastrophic failure (simulated)"}
+{"timestamp": "2025-11-01T09:38:16.420618Z", "level": "INFO", "message": "request_id=r-170 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:16.609396Z", "level": "INFO", "message": "request_id=r-170 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:17.415145Z", "level": "INFO", "message": "request_id=r-171 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:17.594154Z", "level": "WARNING", "message": "request_id=r-171 action=auth status=warning high_latency", "module": "app", "funcName": "process_request", "line": 56}
+{"timestamp": "2025-11-01T09:38:18.399716Z", "level": "INFO", "message": "request_id=r-172 action=auth status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:18.621618Z", "level": "INFO", "message": "request_id=r-172 action=auth status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:19.425201Z", "level": "INFO", "message": "request_id=r-173 action=api status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:19.502003Z", "level": "INFO", "message": "request_id=r-173 action=api status=success", "module": "app", "funcName": "process_request", "line": 58}
+{"timestamp": "2025-11-01T09:38:20.307581Z", "level": "INFO", "message": "request_id=r-174 action=database status=started", "module": "app", "funcName": "process_request", "line": 43}
+{"timestamp": "2025-11-01T09:38:20.471970Z", "level": "INFO", "message": "request_id=r-174 action=database status=success", "module": "app", "funcName": "process_request", "line": 58}
